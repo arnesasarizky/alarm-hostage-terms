@@ -11,7 +11,7 @@ Running `main.py` writes the alarm clock's own excuse (inside the
 `/output/entry.txt`.
 
 The clock kept count — eleven rings — and surrendered to a negotiation
-it never stood a chance in. No randomness, no network, no dependencies.
+it never stood a chance in. No randomness, no network, no dependencies. The line lands because the alarm treats surrendering to a snooze button like a binding treaty.
 
 ## Run it
 
